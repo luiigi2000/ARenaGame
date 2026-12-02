@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: a131af513dc5f5a41802e031db19ff5e
+timeCreated: 1529749176
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 121798
+  packageName: Ground Fitter
+  packageVersion: 1.2.2.1
+  assetPath: Assets/FImpossible Creations/Plugins - Animating/Ground Fitter/Demo
+    Ground Fitter/S_GroundFitter_Demo Root Motion+CharacterController.unity
+  uploadId: 1026422

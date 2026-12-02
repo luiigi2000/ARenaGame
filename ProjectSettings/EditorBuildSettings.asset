@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Samples/XR Interaction Toolkit/3.4.1/Hands Interaction Demo/HandsDemoScene.unity
+    guid: 3ff35cecbcc52cc42945cf531638a60a
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: e35ed9ea70f64f342b6d18ecb858eab7, type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: 9e7be553448fa2546aea5752021cbcf7, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 9b3d62222143c4c74881eeaaca86a05d, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: aa3370f8b3f2b5c4bac6509c1350b075, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 917b195c515c0084cb12d47448f94c39, type: 2}
+    com.unity.xr.management.xrealsettings: {fileID: 11400000, guid: 801d8cc883ac1cd4e99b91d4024381c9, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b8f4345d01b6cd14e858b85dcd3f8f60, type: 2}
+    com.viture.xr.settings: {fileID: 11400000, guid: 15cf6a67abf3d7947abba98f23a63fe4, type: 2}
